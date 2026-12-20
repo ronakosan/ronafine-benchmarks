@@ -1,0 +1,39 @@
+{
+    "id": "5e2bbbf6-6306-4da3-b5da-37cb7eccb879",
+    "started_at": "2026-11-21T18:08:44.059393",
+    "updated_at": "2026-11-21T20:15:07.434443",
+    "finished_at": "2026-11-21T20:15:07.434443",
+    "n_total_trials": 1,
+    "stats": {
+        "n_completed_trials": 1,
+        "n_errored_trials": 0,
+        "n_running_trials": 0,
+        "n_pending_trials": 0,
+        "n_cancelled_trials": 0,
+        "n_retries": 0,
+        "evals": {
+            "multi-agent-harness-team__gemini-4-argon-high__adhoc": {
+                "n_trials": 1,
+                "n_errors": 0,
+                "metrics": [
+                    {
+                        "mean": 0.0
+                    }
+                ],
+                "pass_at_k": {},
+                "reward_stats": {
+                    "reward": {
+                        "0.0": [
+                            "dxb-atc-live__EhyoS57"
+                        ]
+                    }
+                },
+                "exception_stats": {}
+            }
+        },
+        "n_input_tokens": 44873614,
+        "n_cache_tokens": 116742068,
+        "n_output_tokens": 645860,
+        "cost_usd": 55.070744800000014
+    }
+}

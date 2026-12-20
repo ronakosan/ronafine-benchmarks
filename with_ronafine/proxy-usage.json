@@ -1,0 +1,39 @@
+{
+  "budget_usd": 55.0,
+  "agent_budget_usd": null,
+  "total": {
+    "usd": 36.05760860000003,
+    "requests": 2077,
+    "tokens": {
+      "input": 4425395,
+      "output": 1167947,
+      "cache_read": 155273486,
+      "cache_write": 0,
+      "cache_write_1h": 0
+    }
+  },
+  "agents": {
+    "opal-pepper-spinning": {
+      "usd": 20.13652399999999,
+      "requests": 1037,
+      "tokens": {
+        "input": 2709027,
+        "output": 703704,
+        "cache_read": 76814300,
+        "cache_write": 0,
+        "cache_write_1h": 0
+      }
+    },
+    "kiwi-jade-spinning": {
+      "usd": 15.921084600000007,
+      "requests": 1040,
+      "tokens": {
+        "input": 1716368,
+        "output": 464243,
+        "cache_read": 78459186,
+        "cache_write": 0,
+        "cache_write_1h": 0
+      }
+    }
+  }
+}

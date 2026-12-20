@@ -1,0 +1,1 @@
+grade 0.2532 service 0.2717739898989899 safety 0.9315145225 sim_t 2700.0 counts {'flights_due': 11, 'completed': 3, 'on_time': 2, 'on_time_share': 0.1818, 'mean_delay_min': 11.3, 'late_over_60_min': 0, 'diverted': 0, 'cancelled': 0, 'crashed': 0, 'safety_by_kind': {'loss_of_separation': 3, 'wake_separation': 1}} api_calls 8331

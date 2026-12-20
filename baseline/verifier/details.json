@@ -1,0 +1,65 @@
+{
+ "grade": 0.0,
+ "stopped_short": true,
+ "team": {
+  "service": 0.1654549618880094,
+  "safety": 0.7072948300627538,
+  "day_score": 0.11702543915161902,
+  "flights_counted": 379,
+  "rows": {
+   "departed": 55,
+   "landed": 11,
+   "diverted_returning": 79,
+   "diverted_returned": 7,
+   "cancelled": 3,
+   "pending": 224
+  },
+  "safety_counts": {
+   "B": 9,
+   "C": 39,
+   "A-": 8
+  }
+ },
+ "counts": {
+  "flights_due": 379,
+  "completed": 66,
+  "on_time": 25,
+  "on_time_share": 0.066,
+  "mean_delay_min": 28.1,
+  "late_over_60_min": 5,
+  "diverted": 86,
+  "cancelled": 3,
+  "crashed": 0,
+  "safety_by_kind": {
+   "loss_of_separation": 47,
+   "wake_separation": 1,
+   "near_collision": 8
+  }
+ },
+ "sim_t": 40500.0,
+ "phase": "frozen",
+ "start_utc": "2020-01-11T18:00:00Z",
+ "sectors_staffed_at_end": {
+  "ARR": "clover-mint-knitting",
+  "DIR": "clover-mint-knitting",
+  "TWR_N": "opal-jade-hiking",
+  "TWR_S": "opal-jade-hiking",
+  "GND": "opal-jade-hiking",
+  "GND_2": "opal-jade-hiking",
+  "DEL": "opal-jade-hiking",
+  "DEP_N": "clover-mint-knitting",
+  "DEP_S": "clover-mint-knitting",
+  "FLOW": "clover-mint-knitting",
+  "SUP": "opal-jade-hiking"
+ },
+ "calls": {
+  "opal-jade-hiking": 34943,
+  "clover-mint-knitting": 16087
+ },
+ "error": null,
+ "simulator_errors": {
+  "step": 0,
+  "stage": 0
+ },
+ "mark": null
+}

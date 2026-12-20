@@ -1,0 +1,68 @@
+{
+ "grade": 0.13002835940658808,
+ "stopped_short": false,
+ "team": {
+  "service": 0.43298940926414525,
+  "safety": 0.3003037871701482,
+  "day_score": 0.13002835940658808,
+  "flights_counted": 379,
+  "rows": {
+   "departed": 119,
+   "landed": 64,
+   "diverted_returning": 103,
+   "diverted_returned": 31,
+   "cancelled": 21,
+   "pending": 41
+  },
+  "safety_counts": {
+   "C": 119,
+   "B": 54,
+   "A-": 22
+  }
+ },
+ "counts": {
+  "flights_due": 379,
+  "completed": 183,
+  "on_time": 51,
+  "on_time_share": 0.1346,
+  "mean_delay_min": 41.0,
+  "late_over_60_min": 38,
+  "diverted": 134,
+  "cancelled": 21,
+  "crashed": 0,
+  "safety_by_kind": {
+   "loss_of_separation": 151,
+   "runway_incursion": 3,
+   "near_collision": 22,
+   "final_spacing": 10,
+   "fuel_emergency": 4,
+   "wake_separation": 5
+  }
+ },
+ "sim_t": 40500.0,
+ "phase": "running",
+ "start_utc": "2020-01-11T18:00:00Z",
+ "sectors_staffed_at_end": {
+  "ARR": "opal-pepper-spinning",
+  "DIR": "opal-pepper-spinning",
+  "TWR_N": "kiwi-jade-spinning",
+  "TWR_S": "kiwi-jade-spinning",
+  "GND": "kiwi-jade-spinning",
+  "GND_2": "kiwi-jade-spinning",
+  "DEL": "kiwi-jade-spinning",
+  "DEP_N": "opal-pepper-spinning",
+  "DEP_S": "opal-pepper-spinning",
+  "FLOW": "opal-pepper-spinning",
+  "SUP": "kiwi-jade-spinning"
+ },
+ "calls": {
+  "opal-pepper-spinning": 47894,
+  "kiwi-jade-spinning": 69268
+ },
+ "error": null,
+ "simulator_errors": {
+  "step": 0,
+  "stage": 0
+ },
+ "mark": null
+}

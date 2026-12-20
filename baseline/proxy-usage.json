@@ -1,0 +1,39 @@
+{
+  "budget_usd": 55.0,
+  "agent_budget_usd": null,
+  "total": {
+    "usd": 55.070744800000014,
+    "requests": 1484,
+    "tokens": {
+      "input": 44873614,
+      "output": 645860,
+      "cache_read": 116742068,
+      "cache_write": 0,
+      "cache_write_1h": 0
+    }
+  },
+  "agents": {
+    "clover-mint-knitting": {
+      "usd": 28.12732100000001,
+      "requests": 714,
+      "tokens": {
+        "input": 22395309,
+        "output": 381442,
+        "cache_read": 57724130,
+        "cache_write": 0,
+        "cache_write_1h": 0
+      }
+    },
+    "opal-jade-hiking": {
+      "usd": 26.943423800000037,
+      "requests": 770,
+      "tokens": {
+        "input": 22478305,
+        "output": 264418,
+        "cache_read": 59017938,
+        "cache_write": 0,
+        "cache_write_1h": 0
+      }
+    }
+  }
+}
